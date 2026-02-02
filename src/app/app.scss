@@ -1,0 +1,30 @@
+// /src/app/app.component.scss
+
+.app-grid {
+    display: grid;
+    grid-template-columns: var(--sidebar-width) 1fr;
+    grid-template-rows:
+        var(--header-height)
+        1fr
+        var(--footer-height);
+    min-height: 100vh;
+}
+
+
+@media (max-width: 768px) {
+    .app-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows:
+            var(--header-height)
+            1fr
+            var(--footer-height);
+    }
+
+    .app-sidebar {
+        display: none;
+    }
+
+    .app-main {
+        grid-column: 1;
+    }
+}

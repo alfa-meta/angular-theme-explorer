@@ -1,0 +1,11 @@
+// /src/app/components/header/header.scss
+
+:host {
+    grid-column: 1 / -1; 
+    grid-row: 1;
+    background: var(--color-surface);
+    color: var(--color-text);
+    border-bottom: 1px solid var(--color-border);
+    padding: 16px;
+    display: block; // Important: components are inline by default
+}

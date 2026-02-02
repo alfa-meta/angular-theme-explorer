@@ -1,1 +1,25 @@
-/* You can add global styles to this file, and also import other style files */
+// /src/styles.scss
+
+:root {
+    --sidebar-width: 240px;
+    --header-height: 64px;
+    --footer-height: 48px;
+
+    // Gruvbox Light Material Theme
+    --color-bg: #fbf1c7;           // gruvbox light bg
+    --color-surface: #f9f5d7;      // gruvbox light bg0_s (softer)
+    --color-border: #d5c4a1;       // gruvbox light gray
+    --color-text: #3c3836;         // gruvbox light fg (dark text on light bg)
+    --color-text-inverse: #ebdbb2; // gruvbox light fg (light text on dark bg)
+    --color-primary: #af3a03;      // gruvbox light orange
+    --color-primary-dark: #8f3003; // gruvbox light orange (darker)
+    --color-secondary: #79740e;    // gruvbox light green
+    --color-accent: #b57614;       // gruvbox light yellow
+    --color-error: #9d0006;        // gruvbox light red
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}

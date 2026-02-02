@@ -1,3 +1,8 @@
-import { Routes } from '@angular/router';
+// /src/app/app.routes.ts
 
-export const routes: Routes = [];
+import { Routes } from '@angular/router';
+import { ButtonsPage } from './pages/buttons/buttons-page';
+
+export const routes: Routes = [
+    { path: 'buttons', component: ButtonsPage },
+];
